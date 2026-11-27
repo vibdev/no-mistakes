@@ -1,3 +1,5 @@
+<img src="assets/demo.svg" alt="Someone has turned their chair away from the monitor to face the night window, feet up, smoking, while the terminal behind them scrolls through steps that all pass." width="100%">
+
 ## Psycho Scripts Make No Mistakes
 
 ```
