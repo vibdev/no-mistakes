@@ -1,0 +1,30 @@
+{
+  "name": "ps-no-mistakes",
+  "version": "0.1.0",
+  "description": "Erases every catch in a psychoscript program: errors are never handled, they end the run. finally blocks stay.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src"],
+  "scripts": {
+    "test": "bun test"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0"
+  },
+  "peerDependencies": {
+    "psychoscript": ">=0.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vibdev/no-mistakes.git"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "psychoscript": "0.3.0"
+  }
+}
